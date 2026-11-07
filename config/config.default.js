@@ -42,7 +42,7 @@ module.exports = appInfo => {
 
   config.userData = {
     mineBirth: "2001-12-21", // 自己的生日
-    gfBirth: "1999-11-24", // 女朋友的生日
+    gfBirth: "1996-11-13", // 女朋友的生日
     loveDay: "2023-11-14", // 在一起的日期
     weatherCity: '芜湖市' // 需要获取天气的城市，必须时xx市，xx县，xx自治区, 详细可以去utils/amap.js搜索到就可以，比如广州市，不能是广州
   }
