@@ -13,9 +13,9 @@ jobs:
         with:
           ref: 'main'
       - name: Setup node
-        uses: actions/setup-node@v5
+        uses: actions/setup-node@v6
         with:
-          node-version: '16.14.0'
+          node-version: '20.0'
       - name: Depend install and serve
         env:
           WXAPPID: ${{ secrets.WXAPPID }}
